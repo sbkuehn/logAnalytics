@@ -1,24 +1,28 @@
 {
-    "$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
-    "contentVersion": "1.0.0.0",
-    "parameters": {
-      "logAnalyticsWorkspaceName": {
-        "value": "log-analytics"
-      },
-      "automationAccountName": {
-        "value": "azure-automation"
-      },
-      "sku": {
-        "value": "pergb2018"
-      },
-      "location": {
-        "value": "westus"
-      },
-      "resourcePermissions": {
-        "value": true
-      },
-      "retentionInDays": {
-        "value": 120
-      }
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "2.0.0.0",
+  "metadata": {
+    "author": "Shannon Eldridge-Kuehn",
+    "created": "2021-06-12",
+    "updated": "2026-12-24",
+    "description": "Example parameters for depl-LogAnalytAzureAutom.json.",
+    "repository": "https://github.com/sbkuehn/logAnalytics"
+  },
+  "parameters": {
+    "logAnalyticsWorkspaceName": {
+      "value": "log-analytics"
+    },
+    "automationAccountName": {
+      "value": "azure-automation"
+    },
+    "sku": {
+      "value": "PerGB2018"
+    },
+    "resourcePermissions": {
+      "value": true
+    },
+    "retentionInDays": {
+      "value": 120
     }
   }
+}

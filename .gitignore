@@ -1,0 +1,9 @@
+# Script output can include subscription IDs
+*.csv
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+terraform.tfvars

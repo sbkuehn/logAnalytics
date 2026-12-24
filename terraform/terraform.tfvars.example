@@ -1,0 +1,13 @@
+# terraform.tfvars.example
+# Author:  Shannon Eldridge-Kuehn
+# Created: 2026-12-24
+# Repo:    https://github.com/sbkuehn/logAnalytics
+#
+# Copy to terraform.tfvars (gitignored), then fill in your own values.
+
+subscription_id              = "00000000-0000-0000-0000-000000000000"
+resource_group_name          = "rg-monitoring"
+log_analytics_workspace_name = "log-analytics"
+automation_account_name      = "azure-automation"
+retention_in_days            = 120
+resource_permissions         = true
